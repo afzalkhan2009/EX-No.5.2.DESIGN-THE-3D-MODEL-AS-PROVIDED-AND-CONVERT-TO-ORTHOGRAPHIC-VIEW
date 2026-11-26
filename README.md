@@ -1,4 +1,4 @@
-<img width="1907" height="780" alt="Screenshot 2026-11-25 233146" src="https://github.com/user-attachments/assets/1c00967d-f331-4a32-b949-55ef458a8141" />EX NO. 5.2
+NO. 5.2
 
 DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
 
